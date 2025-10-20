@@ -1,0 +1,9 @@
+{
+  "name": "ICASeek",
+  "short_name": "ICASeek",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "description": "Infotech College of Arts and Sciences Portal",
+  "icons": []
+}
